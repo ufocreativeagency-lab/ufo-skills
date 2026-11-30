@@ -1,0 +1,21 @@
+# 🛸 UFO Skills — سكيلز مجانية من UFO Creative × Claude
+
+مكتبة سكيلز لـ **Claude**. بنعملها مع بعض في **تحدي الـ 30 يوم** على [@ufo.ae](https://www.instagram.com/ufo.ae/).
+كل سكيل هنا اتعملت واتجربت على حسابنا الحقيقي الأول، وبعدين نزّلناها ليكم ببلاش.
+
+## السكيلز
+| # | السكيل | بتعمل إيه | تحميل |
+|---|---|---|---|
+| 1 | [ig-grid-rows](skills/ig-grid-rows/README-AR.md) | ترتيب جريد الإنستجرام. Claude بيحلل حسابك ويقسّمه لأقسام على مقاسك، وكل 3 بوستات بيبقوا صورة بانوراما واحدة. | [⬇️ ZIP](https://github.com/ufocreativeagency-lab/ufo-skills/releases/latest/download/ig-grid-rows.zip) |
+
+## تستخدم السكيل إزاي (خطوة واحدة)
+1. دوس **⬇️ ZIP** اللي في الجدول.
+2. فك الضغط، وافتح الفولدر في **Claude Code** أو **Claude Desktop**، وقول له: «استخدم السكيل دي».
+
+أو لو عندك Claude Code، قول له بس: «نزّل السكيل من github.com/ufocreativeagency-lab/ufo-skills».
+
+اعمل تاج لـ **@ufo.ae** لما تجرّبها 🛸
+
+---
+**English:** Free Claude skills by UFO Creative (Dubai), built live during our 30-day Instagram challenge.
+Each skill folder has a `SKILL.md`. Download the ZIP above, or point Claude Code at this repo.

@@ -1,0 +1,14 @@
+{
+  "brand": {
+    "name": "UFO",
+    "tagline": "CREATIVE · BY MO NAAOMY",
+    "website": "www.ufoca.com",
+    "handle": "@ufo.ae",
+    "colors": {"bg": "#fbfaf7", "accent": "#f2c230", "gold": "#a8823a"}
+  },
+  "rows": [
+    {"id": "re", "label": "PORTFOLIO", "short": "REAL ESTATE", "title": "LUXURY LIVING", "subtitle": "Palm Jumeirah",
+     "arabic": "تصوير ومونتاج عقارات فاخرة", "font_size": "92px",
+     "images": ["images/1.jpg", "images/2.jpg", "images/3.jpg", "images/4.jpg", "images/5.jpg"]}
+  ]
+}
