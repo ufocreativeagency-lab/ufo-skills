@@ -11,6 +11,7 @@
 | # | السكيل | بتعمل إيه | تحميل |
 |---|---|---|---|
 | 1 | [ig-grid-rows](skills/ig-grid-rows/README-AR.md) | ترتيب جريد الإنستجرام. Claude بيحلل حسابك ويقسّمه لأقسام على مقاسك، وكل 3 بوستات بيبقوا صورة بانوراما واحدة. | [⬇️ ZIP](https://github.com/ufocreativeagency-lab/ufo-skills/releases/latest/download/ig-grid-rows.zip) |
+| 2 | [ai-video-editor](skills/ai-video-editor/PROMPTS.md) | **مونتير كلود:** 3 برومبتات تخلّي Claude Code يمنتجلك ريلز لوحده. بيسطّب الأدوات، ويتعلّم ذوقك من الرفرنسات، ويمنتج الخام. | [📋 البرومبتات](skills/ai-video-editor/PROMPTS.md) (انسخ وخلاص) |
 
 ## تستخدم السكيل إزاي (خطوة واحدة)
 1. دوس **⬇️ ZIP** اللي في الجدول.
