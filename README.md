@@ -12,6 +12,8 @@
 |---|---|---|---|
 | 1 | [ig-grid-rows](skills/ig-grid-rows/README-AR.md) | ترتيب جريد الإنستجرام. Claude بيحلل حسابك ويقسّمه لأقسام على مقاسك، وكل 3 بوستات بيبقوا صورة بانوراما واحدة. | [⬇️ ZIP](https://github.com/ufocreativeagency-lab/ufo-skills/releases/latest/download/ig-grid-rows.zip) |
 | 2 | [ai-video-editor](skills/ai-video-editor/PROMPTS.md) | **مونتير كلود:** 3 برومبتات تخلّي Claude Code يمنتجلك ريلز لوحده. بيسطّب الأدوات، ويتعلّم ذوقك من الرفرنسات، ويمنتج الخام. | [📋 البرومبتات](skills/ai-video-editor/PROMPTS.md) (انسخ وخلاص) |
+| 3 | [montage-helper](skills/montage-helper/PROMPTS.md) | **مساعد المونتاج:** Subagent على Haiku ياخد المهام الروتينية + /compact، عشان ليمت كلود ميخلصش. | [📋 البرومبتات](skills/montage-helper/PROMPTS.md) (انسخ وخلاص) |
+| 4 | [image-maker](skills/image-maker/PROMPTS.md) | **صور بحسابك:** كلود يفتح ChatGPT أو Gemini من كروم، ويولّد صورك وينزّلها لوحده. | [📋 البرومبتات](skills/image-maker/PROMPTS.md) (انسخ وخلاص) |
 
 ## تستخدم السكيل إزاي (خطوة واحدة)
 1. دوس **⬇️ ZIP** اللي في الجدول.
