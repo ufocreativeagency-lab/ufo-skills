@@ -16,6 +16,7 @@
 | 4 | [image-maker](skills/image-maker/PROMPTS.md) | **صور بحسابك:** كلود يفتح ChatGPT أو Gemini من كروم، ويولّد صورك وينزّلها لوحده. | [📋 البرومبتات](skills/image-maker/PROMPTS.md) (انسخ وخلاص) |
 | 5 | [comment-dm](skills/comment-dm/PROMPTS.md) | **اللينك يوصل على الخاص لوحده:** كلمة في الكومنتات ← رد + رسالة فيها اللينك، بأداة Zorcha + برومبت كلود يكتبلك الكلام. | [📋 الخطوات](skills/comment-dm/PROMPTS.md) (انسخ وخلاص) |
 | 6 | [khabeer](skills/khabeer/README.md) | **الخبير:** سكيل لكلود بيراجع الهوك بتاعك قبل ما تنشر، ويديك ٣ هوكات بديلة، ويتعلّم من أرقام ريلزك إنت. بيبدأ فاضي ويتملي من حسابك. | [📄 SKILL.md](skills/khabeer/SKILL.md) (نزّل الفولدر) |
+| 7 | [project-memory](skills/project-memory/README.md) | **ملف ذاكرة المشروع:** قالب + برومبت يخلّي كلود يفتكر مشروعك في كل شات (Project instructions على claude.ai أو CLAUDE.md في Claude Code). | [📋 القالب](skills/project-memory/README.md) (انسخ وخلاص) |
 
 ## تستخدم السكيل إزاي (خطوة واحدة)
 1. دوس **⬇️ ZIP** اللي في الجدول.
