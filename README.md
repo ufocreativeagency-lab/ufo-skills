@@ -18,6 +18,7 @@
 | 6 | [khabeer](skills/khabeer/README.md) | **الخبير:** سكيل لكلود بيراجع الهوك بتاعك قبل ما تنشر، ويديك ٣ هوكات بديلة، ويتعلّم من أرقام ريلزك إنت. بيبدأ فاضي ويتملي من حسابك. | [📄 SKILL.md](skills/khabeer/SKILL.md) (نزّل الفولدر) |
 | 7 | [project-memory](skills/project-memory/README.md) | **ملف ذاكرة المشروع:** قالب + برومبت يخلّي كلود يفتكر مشروعك في كل شات (Project instructions على claude.ai أو CLAUDE.md في Claude Code). | [📋 القالب](skills/project-memory/README.md) (انسخ وخلاص) |
 | 8 | [auto-subtitles](skills/auto-subtitles/README.md) | **ترجمة تلقائية للريل:** Claude Code يشغّل Whisper على جهازك ويطلّعلك ملف SRT بتوقيت كل جملة، تسحبه على CapCut أو Premiere. | [📋 البرومبت](skills/auto-subtitles/README.md) (انسخ وخلاص) |
+| 9 | [anti-ai-look](skills/anti-ai-look/README.md) | **خلّي مونتاجك ميبانش AI:** ٤ علامات بتفضح المونتاج المعمول بـAI (كابشن جملة واحدة، سكتات، زوم ثابت، مفيش إفكتات)، وبرومبت لـ Claude Code يشيلهم كلهم مرة واحدة. | [📋 البرومبتات](skills/anti-ai-look/README.md) (انسخ وخلاص) |
 
 ## تستخدم السكيل إزاي (خطوة واحدة)
 1. دوس **⬇️ ZIP** اللي في الجدول.
